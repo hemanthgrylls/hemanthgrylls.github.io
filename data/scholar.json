@@ -1,9 +1,9 @@
 {
   "_comment": "Google Scholar citation snapshot. Update via tools/scholar-diff.py to see what changed since the last snapshot. Not used by the site at runtime.",
   "profile": "https://scholar.google.com/citations?user=fM2UaHoAAAAJ&hl=en",
-  "snapshot_date": "2026-10-09",
+  "snapshot_date": "2026-11-28",
   "totals": {
-    "citations": 132,
+    "citations": 138,
     "h_index": 8,
     "i10_index": 7
   },
@@ -25,7 +25,7 @@
       "title": "PINNs for solving unsteady Maxwell's equations: convergence issues and comparative assessment with compact schemes",
       "venue": "Neural Computing and Applications 37(29)",
       "year": 2025,
-      "citations": 16,
+      "citations": 19,
       "cluster": "12487170460871723883"
     },
     "bow-shock-bleed-holes": {
@@ -45,7 +45,7 @@
       "title": "On the scaling of three-dimensional shock-induced separated flow due to protuberances",
       "venue": "Physics of Fluids 34(7)",
       "year": 2022,
-      "citations": 11
+      "citations": 12
     },
     "gpu-choked-jets": {
       "title": "GPU-accelerated numerical study of temperature effects in choked under-expanded supersonic jets",
@@ -64,7 +64,7 @@
       "title": "Quantum physics-informed neural networks for Maxwell's equations",
       "venue": "Quantum Machine Intelligence 8(1)",
       "year": 2026,
-      "citations": 10,
+      "citations": 11,
       "cluster": "5606370850145757465"
     },
     "jfm-area-expansion": {
@@ -84,7 +84,7 @@
       "title": "Improving Accuracy and Efficiency of Implicit Neural Representations",
       "venue": "arXiv:2509.12980",
       "year": 2025,
-      "citations": 2
+      "citations": 3
     },
     "latent-enkf": {
       "title": "Feature-preserving Latent-EnKF for Data Assimilation of Flows with Shocks",
@@ -183,6 +183,20 @@
       "h_index": 8,
       "i10_index": 7,
       "note": "routine check; +1 on second-derivative-schemes, +1 on quantum-pinns-maxwell; i10-index 6 -> 7"
+    },
+    {
+      "date": "2026-11-02",
+      "citations": 135,
+      "h_index": 8,
+      "i10_index": 7,
+      "note": "snapshot update (+3)"
+    },
+    {
+      "date": "2026-11-28",
+      "citations": 138,
+      "h_index": 8,
+      "i10_index": 7,
+      "note": "snapshot update (+3)"
     }
   ]
 }
