@@ -718,6 +718,14 @@ main > section:first-of-type { padding-top: clamp(14px, 2vw, 22px); }
     repeating-linear-gradient(to bottom, #CBD5CE 0, #CBD5CE 2px, transparent 2px, transparent 9px),
     url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPScyMDAnIGhlaWdodD0nMjAwJyB2aWV3Qm94PScwIDAgMjAwIDIwMCc+CiAgPGcgZmlsbD0nbm9uZScgc3Ryb2tlPScjNUM3QTk5JyBzdHJva2Utb3BhY2l0eT0nMC4xNicgc3Ryb2tlLXdpZHRoPScxLjYnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCc+CiAgICA8cGF0aCBkPSdNMzAgMTIgQzM0IDI4IDI5IDQwIDM1IDU1Jy8+CiAgICA8cGF0aCBkPSdNMzIgMjYgQzI1IDIzIDE3IDI2IDExIDM0Jy8+CiAgICA8cGF0aCBkPSdNMzIgMjYgQzM5IDI1IDQ2IDMwIDQ5IDM4Jy8+CiAgICA8cGF0aCBkPSdNMTUwIDEzOCBDMTU0IDE1MyAxNDkgMTY1IDE1NSAxODAnLz4KICAgIDxwYXRoIGQ9J00xNTIgMTUxIEMxNDUgMTQ4IDEzNyAxNTEgMTMxIDE1OScvPgogICAgPHBhdGggZD0nTTE1MiAxNTEgQzE1OSAxNTAgMTY2IDE1NSAxNjkgMTYzJy8+CiAgPC9nPgogIDxnIGZpbGw9JyM1QzdBOTknIGZpbGwtb3BhY2l0eT0nMC4xNycgc3Ryb2tlPSdub25lJz4KICAgIDxjaXJjbGUgY3g9JzcyJyBjeT0nNDgnIHI9JzIuNScvPgogICAgPGNpcmNsZSBjeD0nMTEyJyBjeT0nODgnIHI9JzEuOCcvPgogICAgPGNpcmNsZSBjeD0nMTYyJyBjeT0nMzgnIHI9JzIuMScvPgogICAgPGNpcmNsZSBjeD0nMjAnIGN5PScxMDgnIHI9JzEuNycvPgogICAgPGNpcmNsZSBjeD0nOTYnIGN5PScxNTAnIHI9JzIuNicvPgogICAgPGNpcmNsZSBjeD0nMTc2JyBjeT0nMTE4JyByPScxLjknLz4KICAgIDxjaXJjbGUgY3g9JzUwJyBjeT0nMTcwJyByPScxLjcnLz4KICAgIDxjaXJjbGUgY3g9JzEzMCcgY3k9JzE4JyByPScxLjUnLz4KICAgIDxjaXJjbGUgY3g9JzgnIGN5PSc2MCcgcj0nMS42Jy8+CiAgICA8Y2lyY2xlIGN4PScxOTAnIGN5PScxNjAnIHI9JzEuNicvPgogIDwvZz4KPC9zdmc+");
 }
+.poem-bg.theme-wip {
+  background-color: #FBF3E6;
+  background-image:
+    radial-gradient(circle 5px, var(--ground) 5px, transparent 5.3px),
+    radial-gradient(circle 7px, #E7D9BE 7px, transparent 7.2px),
+    repeating-linear-gradient(to bottom, #EEE0C5 0, #EEE0C5 2px, transparent 2px, transparent 9px);
+}
+.poem-art { display: flex; justify-content: center; margin: 2px 0 10px; }
 .poem-title {
   text-align: center;
   font-family: var(--display); font-size: 16px; font-weight: 500; color: var(--text);
