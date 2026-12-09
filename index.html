@@ -92,15 +92,34 @@
     <div class="wrap split">
       <div>
         <p class="standfirst">Dr. Hemanth Chandravamsi is a postdoctoral fellow at Johns Hopkins University, specializing in the development of numerical algorithms, machine learning models, and high-performance computational tools for solving forward and inverse problems in fluid dynamics. His research addresses fundamental and applied challenges in engineering, with applications spanning aerodynamics, high-speed propulsion systems, and aeroacoustics.</p>
-        <figure class="video-figure">
-          <div class="video-embed" id="ytfacade" role="button" tabindex="0" aria-label="Play the video">
-            <img class="yt-poster" src="https://i.ytimg.com/vi/B1hGOlWYCCA/maxresdefault.jpg" alt="Video preview" loading="lazy" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/B1hGOlWYCCA/hqdefault.jpg'" />
-            <span class="yt-play" aria-hidden="true"></span>
+        <div class="rslides" id="rslides" aria-label="Research areas, illustrated">
+          <button type="button" class="r-nav r-prev" id="rslides-prev" aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
+          <button type="button" class="r-nav r-next" id="rslides-next" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+          <div class="rslides-viewport">
+            <div class="rslides-track" id="rslides-track">
+              <div class="rslide" data-area="Computational fluid dynamics" data-link="https://www.youtube.com/watch?v=B1hGOlWYCCA&amp;t=144s" data-credit="https://gfm.aps.org/meetings/dfd-2023/650210c2199e4c1475d6f135">
+                <video src="assets/home/research/cfd-jet.mp4" autoplay muted playsinline preload="auto"></video>
+              </div>
+              <div class="rslide" data-area="Shock-structure interactions" data-credit-text="Heppner et al., JFM, 2026">
+                <video src="assets/home/research/shock-structure.mp4" autoplay muted playsinline preload="auto"></video>
+              </div>
+              <div class="rslide" data-area="High-speed flows">
+                <video src="assets/home/research/hypersonic-flow.mp4" autoplay muted playsinline preload="auto"></video>
+              </div>
+              <div class="rslide" data-area="Data assimilation">
+                <video src="assets/home/research/data-assimilation.mp4" autoplay muted playsinline preload="auto"></video>
+              </div>
+            </div>
           </div>
-          <figcaption class="video-cap">
-            <a href="https://gfm.aps.org/meetings/dfd-2023/650210c2199e4c1475d6f135" target="_blank" rel="noopener">APS-DFD 2023 Gallery of Fluid Motion submission ↗</a>
-          </figcaption>
-        </figure>
+          <span class="rslide-area" id="rslides-area"><a class="rslide-link" href="https://www.youtube.com/watch?v=B1hGOlWYCCA&amp;t=144s" target="_blank" rel="noopener" aria-label="Watch the full video on YouTube"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14 21 3"/></svg></a>Computational fluid dynamics</span>
+          <span class="rslide-credit" id="rslides-credit"><a href="https://gfm.aps.org/meetings/dfd-2023/650210c2199e4c1475d6f135" target="_blank" rel="noopener">Chandravamsi et al. APS-DFD gallery of fluid motion</a></span>
+          <div class="rslides-dots" id="rslides-dots">
+            <span class="r-dot is-active"></span>
+            <span class="r-dot"></span>
+            <span class="r-dot"></span>
+            <span class="r-dot"></span>
+          </div>
+        </div>
         <p class="research-areas"><b>Research areas.</b> Computational fluid dynamics (CFD), numerical analysis, data assimilation, machine learning, inverse problems, shock waves</p>
 
         <div class="featured-box" id="featured-box">
@@ -187,6 +206,7 @@
 </footer>
 
 <script src="assets/fields.js"></script>
+<script src="assets/rslides.js"></script>
 <script src="assets/featured.js"></script>
 <script src="assets/navflow.js"></script>
 <script>
@@ -393,19 +413,6 @@
     });
   }
 
-  var f = document.getElementById("ytfacade");
-  if (f) {
-    var play = function () {
-      f.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/B1hGOlWYCCA?autoplay=1&modestbranding=1&rel=0&playsinline=1" title="Large-eddy simulation of an impinging supersonic jet" allow="autoplay; encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>';
-      f.removeAttribute("role");
-      f.removeAttribute("tabindex");
-      f.removeAttribute("aria-label");
-    };
-    f.addEventListener("click", play);
-    f.addEventListener("keydown", function (e) {
-      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); play(); }
-    });
-  }
 })();
 </script>
 </body>
