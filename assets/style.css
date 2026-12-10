@@ -449,11 +449,20 @@ main > section:first-of-type { padding-top: clamp(14px, 2vw, 22px); }
 /* research areas, plain text */
 .research-areas { margin: 8px 0 0; font-size: 15px; color: var(--muted); line-height: 1.6; }
 
+.featured-label {
+  margin: 20px 0 8px;
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: 13px;
+  letter-spacing: .02em;
+  color: var(--muted);
+}
+
 /* featured research: compact card, one slide at a time, auto-advancing */
 .featured-box {
   position: relative;
   max-width: 560px;
-  margin-top: 20px;
+  margin-top: 0;
   background: #fff;
   border: 1px solid var(--line);
   border-radius: var(--r);
