@@ -992,8 +992,8 @@ main > section:first-of-type { padding-top: clamp(14px, 2vw, 22px); }
 }
 .center-fig {
   display: block;
-  width: 92%;
-  max-width: 92%;
+  width: 82%;
+  max-width: 82%;
   margin: 14px auto 0;
 }
 .video-caption {
