@@ -742,6 +742,8 @@ main > section:first-of-type { padding-top: clamp(14px, 2vw, 22px); }
 .misc-toc a { font-family: var(--display); font-size: 16px; color: var(--cool); text-decoration: underline; text-underline-offset: 3px; }
 .misc-toc a:hover { color: color-mix(in srgb, var(--cool) 82%, black); }
 .misc-group {
+  position: relative;
+  overflow: hidden;
   scroll-margin-top: 84px;
   background: #fff;
   border: 1px solid var(--line);
@@ -749,6 +751,13 @@ main > section:first-of-type { padding-top: clamp(14px, 2vw, 22px); }
   padding: 18px 26px 6px;
   box-shadow: 0 1px 3px rgba(20, 30, 60, .05);
   margin-bottom: 18px;
+}
+.misc-group:not(#poetry)::before {
+  content: "";
+  position: absolute; top: 0; left: 0; right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--cool), var(--warm));
+  opacity: .85;
 }
 .misc-group > h3 {
   font-family: var(--display); font-size: 14px; font-weight: 600;
@@ -954,11 +963,49 @@ main > section:first-of-type { padding-top: clamp(14px, 2vw, 22px); }
 .id-logo { display: inline-block; height: 40px; width: auto; max-width: 100%; }
 .cv-body .title { font-family: var(--display); font-weight: 600; font-size: 17px; margin: 0 0 4px; line-height: 1.35; }
 .cv-body .title .note-inline { color: var(--warm); }
+.side-logos {
+  float: right;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+  width: 170px;
+  max-width: 42%;
+  margin: 0 0 12px 18px;
+}
+.side-logo { display: block; width: 100%; height: auto; object-fit: contain; }
+@media (max-width: 560px) {
+  .side-logos { float: none; width: 100%; max-width: 100%; margin: 0 0 14px; align-items: flex-start; }
+}
 .cv-body .host { color: var(--muted); font-size: 14.5px; margin: 0 0 7px; line-height: 1.5; }
 .cv-body .host b { color: #2b313c; font-weight: 600; }
 .cv-body ul { margin: 5px 0 0; padding-left: 18px; }
 .cv-body li { font-size: 14.5px; color: #38404e; line-height: 1.55; margin-bottom: 4px; }
 .cv-body li:last-child { margin-bottom: 0; }
+.cv-ref { font-size: 13px; color: var(--muted); margin: 10px 0 0; padding-top: 10px; border-top: 1px solid var(--line); line-height: 1.5; }
+.cv-ref i { font-style: italic; }
+.center-video {
+  display: block;
+  width: 72%;
+  max-width: 72%;
+  margin: 14px auto 0;
+}
+.center-fig {
+  display: block;
+  width: 92%;
+  max-width: 92%;
+  margin: 14px auto 0;
+}
+.video-caption {
+  font-size: 12.5px;
+  font-style: italic;
+  color: var(--muted);
+  text-align: center;
+}
+.center-caption {
+  width: 72%;
+  margin: 6px auto 0;
+}
 .cv-table { width: 100%; border-collapse: collapse; margin: 0; }
 .cv-table td { padding: 7px 0; vertical-align: top; font-size: 15px; line-height: 1.5; }
 .cv-table td.k { font-weight: 600; width: 150px; color: var(--text); padding-right: 16px; }
