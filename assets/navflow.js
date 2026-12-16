@@ -19,6 +19,25 @@
   }
 })();
 
+/* "more" dropdown: click-to-toggle for touch/keyboard, closes on outside click. */
+(function () {
+  "use strict";
+  var more = document.querySelector(".nav-more");
+  if (!more) return;
+  var link = more.querySelector(".nav-more-link");
+  link.addEventListener("click", function (e) {
+    if (window.matchMedia("(max-width: 600px)").matches) return;
+    e.preventDefault();
+    more.classList.toggle("open");
+  });
+  document.addEventListener("click", function (e) {
+    if (!more.contains(e.target)) more.classList.remove("open");
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") more.classList.remove("open");
+  });
+})();
+
 (function () {
   "use strict";
   var canvas = document.getElementById("navflow");

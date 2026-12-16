@@ -31,7 +31,14 @@
       <a href="cv.html">cv</a>
       <a href="publications.html">publications</a>
       <a href="software.html" aria-current="page">software</a>
-      <a href="misc.html">more</a>
+      <div class="nav-more">
+        <a href="misc.html" class="nav-more-link">more<svg class="nav-more-caret" viewBox="0 0 10 6" width="10" height="6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="nav-more-menu">
+        <a href="poetry.html">poetry</a>
+        <a href="books.html">book recommendations</a>
+        <a href="links.html">useful links</a>
+        </div>
+      </div>
     </div>
   </div>
 </nav>
@@ -39,6 +46,8 @@
 <main>
   <section class="section">
     <div class="wrap cv">
+
+      <p class="sub">Following is a list of codes I&rsquo;ve built or co-developed through my Ph.D. and postdoc.</p>
 
       <div class="cv-card">
         <h3>MIGHTY</h3>
@@ -50,17 +59,20 @@
               <img class="side-logo" src="assets/logos/cfdlab.svg" alt="CFDLAB logo" loading="lazy" />
             </div>
             <ul>
-              <li>Built from scratch during my Ph.D. (2021-22).</li>
+              <li>Built from scratch during my Ph.D. (2021-24).</li>
               <li>Written in modern <b>Fortran</b>, parallelized to GPUs using <b>OpenACC</b>, scaled across multiple GPUs using <b>MPI</b>.</li>
               <li>Solves the 3D compressible Navier-Stokes equations in curvilinear coordinates.</li>
               <li>Implicit large-eddy simulation (LES).</li>
               <li>Tested to scale with near 100% efficiency on up to 16 GPUs <span class="note-inline">(sponsor me some compute time, I wanna benchmark with more!)</span></li>
               <li>Multi-block, with up to 7th-order discretization accuracy.</li>
+              <li>Immersed boundary method (IBM) for both stationary and moving bodies.</li>
               <li>Lightweight solver; has been a workhorse since 2022 of collaboration between CFDLAB (Prof. Steven Frankel and me) and the experimental group TFML (Prof. Omri Ram, Jibu T. Jose, Yoav Gichon, and Raz Heppner) at the Technion.</li>
               <li>Later versions adopted at Elbit Systems, Israel, for hypersonic RANS simulations.</li>
             </ul>
             <video class="center-video" src="assets/software/mighty-jet.mp4" autoplay muted loop playsinline></video>
             <p class="video-caption center-caption">Mach 1.35 sonic jet undergoing a flapping screech mode</p>
+            <video class="center-video" src="assets/software/mighty-bodyfitted.mp4" autoplay muted loop playsinline></video>
+            <p class="video-caption center-caption">Surface pressure on an axisymmetric body flying at Mach 6</p>
             <p class="cv-ref">H. Chandravamsi, A. S. Chamarthi, N. Hoffmann, S. H. Frankel, &ldquo;<a href="https://doi.org/10.1016/j.compfluid.2023.105859" target="_blank" rel="noopener">On the application of gradient based reconstruction for flow simulations on generalized curvilinear and dynamic mesh domains</a>,&rdquo; <i>Computers &amp; Fluids</i>, 258, 2023.<br />H. Chandravamsi, S. H. Frankel, &ldquo;<a href="https://doi.org/10.1016/j.jcp.2024.113170" target="_blank" rel="noopener">High resolution optimized high-order schemes for discretization of non-linear straight and mixed second derivative terms</a>,&rdquo; <i>Journal of Computational Physics</i>, 513, 2024.</p>
           </div>
         </div>
@@ -80,7 +92,7 @@
               <li>Built in collaboration between CFDLAB (Prof. Steven Frankel) and the experimental group TFML (Prof. Omri Ram, Yoav Gichon, Jibu T. Jose, Yigal Evron, and Raz Heppner) at the Technion.</li>
               <li>Implements Whitham&rsquo;s geometrical shock dynamics (GSD): a reduced-order Lagrangian framework that tracks the shock front as a set of elementary ray tubes.</li>
               <li>Shock strength evolved via the area-Mach number (A-M) relation, with a correction applied where the front expands.</li>
-              <li>Explicit Euler time-stepping under a CFL &lt; 0.5 constraint; grid-point spacing regularized and wall-perpendicularity enforced at boundaries.</li>
+              <li>Explicit time-stepping, with grid-point spacing regularized and wall-perpendicularity enforced at boundaries.</li>
               <li>Compared against large-eddy simulations and shock-tube experiments.</li>
               <li>Used to predict shock-front evolution through abrupt area expansions and local constrictions in duct flows.</li>
             </ul>
