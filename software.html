@@ -61,13 +61,13 @@
             <ul>
               <li>Built from scratch during my Ph.D. (2021-24).</li>
               <li>Written in modern <b>Fortran</b>, parallelized to GPUs using <b>OpenACC</b>, scaled across multiple GPUs using <b>MPI</b>.</li>
-              <li>Solves the 3D compressible Navier-Stokes equations in curvilinear coordinates.</li>
-              <li>Implicit large-eddy simulation (LES).</li>
-              <li>Tested to scale with near 100% efficiency on up to 16 GPUs <span class="note-inline">(sponsor me some compute time, I wanna benchmark with more!)</span></li>
-              <li>Multi-block, with up to 7th-order discretization accuracy.</li>
-              <li>Immersed boundary method (IBM) for both stationary and moving bodies.</li>
+              <li>Solves the 3D compressible <b>Navier-Stokes equations</b> in curvilinear coordinates.</li>
+              <li>Implicit <b>large-eddy simulation (LES)</b>.</li>
+              <li>Tested to scale with near <b>100% efficiency</b> on up to <b>16 GPUs</b> <span class="note-inline">(sponsor me some compute time, I wanna benchmark with more!)</span></li>
+              <li>Multi-block, with up to <b>7th-order</b> discretization accuracy.</li>
+              <li><b>Immersed boundary method (IBM)</b> for both stationary and moving bodies.</li>
               <li>Lightweight solver; has been a workhorse since 2022 of collaboration between CFDLAB (Prof. Steven Frankel and me) and the experimental group TFML (Prof. Omri Ram, Jibu T. Jose, Yoav Gichon, and Raz Heppner) at the Technion.</li>
-              <li>Later versions adopted at Elbit Systems, Israel, for hypersonic RANS simulations.</li>
+              <li>Later versions adopted at <b>Elbit Systems</b>, Israel, for <b>hypersonic RANS</b> simulations.</li>
             </ul>
             <video class="center-video" src="assets/software/mighty-jet.mp4" autoplay muted loop playsinline></video>
             <p class="video-caption center-caption">Mach 1.35 sonic jet undergoing a flapping screech mode</p>
@@ -90,10 +90,10 @@
             </div>
             <ul>
               <li>Built in collaboration between CFDLAB (Prof. Steven Frankel) and the experimental group TFML (Prof. Omri Ram, Yoav Gichon, Jibu T. Jose, Yigal Evron, and Raz Heppner) at the Technion.</li>
-              <li>Implements Whitham&rsquo;s geometrical shock dynamics (GSD): a reduced-order Lagrangian framework that tracks the shock front as a set of elementary ray tubes.</li>
-              <li>Shock strength evolved via the area-Mach number (A-M) relation, with a correction applied where the front expands.</li>
+              <li>Implements Whitham&rsquo;s <b>geometrical shock dynamics (GSD)</b>: a reduced-order Lagrangian framework that tracks the shock front as a set of elementary ray tubes.</li>
+              <li>Shock strength evolved via the <b>area-Mach number (A-M) relation</b>, with a correction applied where the front expands.</li>
               <li>Explicit time-stepping, with grid-point spacing regularized and wall-perpendicularity enforced at boundaries.</li>
-              <li>Compared against large-eddy simulations and shock-tube experiments.</li>
+              <li>Compared against <b>large-eddy simulations</b> and <b>shock-tube experiments</b>.</li>
               <li>Used to predict shock-front evolution through abrupt area expansions and local constrictions in duct flows.</li>
             </ul>
             <img class="center-fig" src="assets/software/gsd-constriction.png" alt="Shock propagating through a local constriction, shown via schlieren experiment, LES, and GSD solver, at five instants in time" loading="lazy" />
@@ -114,10 +114,10 @@
             </div>
             <ul>
               <li>Co-developed during my postdoc at the Technion.</li>
-              <li>Written in Python, built on PyTorch.</li>
-              <li>Unifies classical and quantum PINN training.</li>
-              <li>Benchmarked on PDEs across several categories: hyperbolic conservation laws (advection equation, inviscid Burgers equation, Sod shock tube, 2D Riemann problem), reaction-diffusion (Allen-Cahn equation), incompressible flows (lid-driven cavity, 2D blood flow in a stenosis), and electromagnetic wave propagation (Maxwell&rsquo;s equations).</li>
-              <li>Open-source: <a href="https://github.com/zivchen9993/QPINNACLE" target="_blank" rel="noopener">github.com/zivchen9993/QPINNACLE</a>.</li>
+              <li>Written in <b>Python</b>, built on <b>PyTorch</b>.</li>
+              <li>Unifies classical and <b>quantum PINN</b> training.</li>
+              <li>Benchmarked on PDEs across several categories: <b>hyperbolic conservation laws</b> (advection equation, inviscid Burgers equation, Sod shock tube, 2D Riemann problem), <b>reaction-diffusion</b> (Allen-Cahn equation), <b>incompressible flows</b> (lid-driven cavity, 2D blood flow in a stenosis), and <b>electromagnetic wave propagation</b> (Maxwell&rsquo;s equations).</li>
+              <li><b>Open-source</b>: <a href="https://github.com/zivchen9993/QPINNACLE" target="_blank" rel="noopener">github.com/zivchen9993/QPINNACLE</a>.</li>
             </ul>
             <p class="cv-ref">Z. Chen<sup>†</sup>, H. Chandravamsi<sup>†</sup>, S. Pisnoy<sup>†</sup>, A. Goldgewert, G. Shaviner, B. Shrager, S. H. Frankel, &ldquo;<a href="https://arxiv.org/abs/2604.15645" target="_blank" rel="noopener">Hybrid Quantum-Classical PINNs for Scientific Computing: A Multi-GPU Open-Source Framework</a>,&rdquo; arXiv:2604.15645, 2026.<br />G. G. Shaviner, H. Chandravamsi, S. Pisnoy, Z. Chen, S. H. Frankel, &ldquo;<a href="https://arxiv.org/abs/2504.12144" target="_blank" rel="noopener">PINNs for Solving Unsteady Maxwell&rsquo;s Equations: Convergence Issues and Comparative Assessment with Compact Schemes</a>,&rdquo; arXiv:2504.12144, 2025.</p>
           </div>
