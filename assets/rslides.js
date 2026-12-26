@@ -27,6 +27,7 @@
 
     function renderArea(slide) {
       if (!areaEl) return;
+      areaEl.classList.toggle("on-light", slide.getAttribute("data-area-light-bg") === "true");
       areaEl.innerHTML = "";
       var link = slide.getAttribute("data-link");
       if (link) {
@@ -56,6 +57,17 @@
         creditEl.appendChild(a);
       } else if (text) {
         creditEl.appendChild(document.createTextNode(text));
+      }
+      var extraLink = slide.getAttribute("data-credit-extra-link");
+      var extraText = slide.getAttribute("data-credit-extra-text");
+      if (extraLink && extraText) {
+        if (credit || text) creditEl.appendChild(document.createTextNode(" · "));
+        var b = document.createElement("a");
+        b.href = extraLink;
+        b.target = "_blank";
+        b.rel = "noopener";
+        b.textContent = extraText;
+        creditEl.appendChild(b);
       }
     }
 
